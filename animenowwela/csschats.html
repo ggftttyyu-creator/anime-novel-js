@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Признание — сцена</title>
+  <link rel="stylesheet" href="htmlacahst.css" />
+</head>
+<body>
+  <div id="game">
+    <div id="bg" class="layer" aria-label="Фон"></div>
+
+    <div id="characters" class="layer" aria-label="Персонажи">
+      <img id="aoiSprite" class="sprite" alt="Аой" />
+    </div>
+
+    <div id="dialog" class="layer">
+      <div id="speaker" class="speaker">&nbsp;</div>
+      <div id="line" class="line"></div>
+
+      <div id="choices" class="choices" hidden></div>
+
+      <div class="controls">
+        <button id="musicBtn" class="btn btn-music" type="button" aria-label="Включить музыку">Music: Off</button>
+        <button id="nextBtn" class="btn" type="button">Далее</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="jschats.js"></script>
+</body>
+</html>
+
